@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Toolbox - Explore 60+ AI Tools</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <a href="index.html" class="logo">AI Pedia</a>
+            </div>
+            <div class="nav-links">
+                <a href="index.html" class="nav-link active">← BACK TO HOME</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Container -->
+    <div id="app">
+        <!-- Home Page -->
+        <!-- Tools Page -->
+        <div id="toolsPage" class="page active">
+            <div class="tools-header">
+                <h1>Explore AI Tools</h1>
+                <p>60+ tools across 5 categories — rated, reviewed, and ranked for 2026</p>
+
+                <!-- Search Bar -->
+                <div class="search-container">
+                    <input 
+                        type="text" 
+                        id="searchInput" 
+                        class="search-input" 
+                        placeholder="Search tools, categories, features…"
+                        onkeyup="filterTools()"
+                    >
+                    <span class="search-icon">🔍</span>
+                </div>
+
+                <!-- Category Tabs -->
+                <div class="category-tabs">
+                    <button class="tab-btn active" data-category="all" onclick="setCategory('all')">All Tools</button>
+                    <button class="tab-btn" data-category="coding" onclick="setCategory('coding')">Coding AI</button>
+                    <button class="tab-btn" data-category="text" onclick="setCategory('text')">Text AI</button>
+                    <button class="tab-btn" data-category="audio" onclick="setCategory('audio')">Audio AI</button>
+                    <button class="tab-btn" data-category="video" onclick="setCategory('video')">Video AI</button>
+                    <button class="tab-btn" data-category="image" onclick="setCategory('image')">Image AI</button>
+                </div>
+
+                <!-- Results Count -->
+                <div class="results-info">
+                    <span id="resultsCount">60 tools found</span>
+                </div>
+            </div>
+
+            <!-- Tools Grid -->
+            <div id="toolsGrid" class="tools-grid">
+                <!-- Tools will be inserted here by JavaScript -->
+            </div>
+        </div>
+
+        <!-- Tool Detail Page -->
+        <div id="detailPage" class="page">
+            <div class="detail-header">
+                <button class="btn-back" onclick="goToTools()">← Back to Tools</button>
+            </div>
+            <div id="detailContent" class="detail-content">
+                <!-- Tool details will be inserted here by JavaScript -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
